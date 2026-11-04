@@ -67,4 +67,5 @@ Lead of<a href="https://www.instagram.com/codeglobaliti_developer/">Code Globali
 
 ## Github Stats
 
+![Myatech-Roadmap-Web-Developer Stats](https://readme-stats-github.pages.dev/api/repo?username=igedemahayana&repo=Myatech-Roadmap-Web-Developer&theme=shadow)
 ![Top Languages](https://readme-stats-github.pages.dev/api/top-langs?username=igedemahayana&theme=shadow)
