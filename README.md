@@ -34,10 +34,10 @@ Lead of<a href="https://www.instagram.com/codeglobaliti_developer/"> Code Global
 <a href="#"><img src="https://github.com/LelouchFR/skill-icons/blob/main/assets/gsap-dark.svg" width="50"></a>
 <a href="#"><img src="https://github.com/onemarc/tech-icons/blob/main/icons/react-dark.svg" width="50"></a>
 
-## Best Project
+<!-- ## Best Project
 
 ![Myastudy-Tech-Fest-INSTIKI-2026 Stats](https://readme-stats-github.pages.dev/api/repo?username=igedemahayana&repo=Myastudy-Tech-Fest-INSTIKI-2026&theme=shadow)
-![Myaeco-Green Stats](https://readme-stats-github.pages.dev/api/repo?username=igedemahayana&repo=Myaeco-Green&theme=shadow)
+![Myaeco-Green Stats](https://readme-stats-github.pages.dev/api/repo?username=igedemahayana&repo=Myaeco-Green&theme=shadow) -->
 
 <!-- ## Achievements
 
