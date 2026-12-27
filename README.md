@@ -8,12 +8,13 @@
 Education: SMK TI Bali Global Klungkung <br>
 Major: Software Engineering <br>
 Expertise: UI UX Designer, Frontend Web <br>
+Skills: Public Speaking <br>
 </h3>
 
 <h3>
-Owner Of Youtube<a href="https://www.youtube.com/@Myanaa_">Myanaa</a><br>
-Founder of<a href="https://www.tiktok.com/@myatech.id">Myatech.id</a><br>
-Lead of<a href="https://www.instagram.com/codeglobaliti_developer/">Code Globaliti Developer</a> <br>
+Owner Of Youtube<a href="https://www.youtube.com/@Myanaa_"> Myanaa</a><br>
+Founder of<a href="https://www.tiktok.com/@myatech.id"> Myatech.id</a><br>
+Lead of<a href="https://www.instagram.com/codeglobaliti_developer/"> Code Globaliti Developer</a> <br>
 </h3>
 
 <!-- ## Stats Github
