@@ -39,7 +39,7 @@ Lead of<a href="https://www.instagram.com/codeglobaliti_developer/"> Code Global
 ![Myastudy-Tech-Fest-INSTIKI-2026 Stats](https://readme-stats-github.pages.dev/api/repo?username=igedemahayana&repo=Myastudy-Tech-Fest-INSTIKI-2026&theme=shadow)
 ![Myaeco-Green Stats](https://readme-stats-github.pages.dev/api/repo?username=igedemahayana&repo=Myaeco-Green&theme=shadow)
 
-## Achievements
+<!-- ## Achievements
 
 <ul>
   <li>1st Rank – Grade 11 Software Engineering</li>
@@ -48,7 +48,7 @@ Lead of<a href="https://www.instagram.com/codeglobaliti_developer/"> Code Global
   <li>2nd Place – LKS (Provincial) AI Exhibition</li>
   <li>2nd Rank – Grade 10 Software Engineering</li>
   <li>6th Place – Web Design FASTEKNO ITB Stikom Bali</li>
-</ul>
+</ul> -->
 
 <!-- ## Competitions & Participation
 
