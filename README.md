@@ -23,10 +23,7 @@ Lead of<a href="https://www.instagram.com/codeglobaliti_developer/"> Code Global
 
 ## Tools Skilss
 
-<a href="#"><img src="https://github.com/onemarc/tech-icons/blob/main/icons/figma-dark.svg" width="50"></a>
-<a href="#"><img src="https://github.com/onemarc/tech-icons/blob/main/icons/vscode-dark.svg" width="50"></a>
-<a href="#"><img src="https://github.com/onemarc/tech-icons/blob/main/icons/git.svg" width="50"></a>
-<a href="#"><img src="https://github.com/onemarc/tech-icons/blob/main/icons/github-dark.svg" width="50"></a>
+[![My Skills](https://skillicons.dev/icons?i=figma&theme=light,notion,vercel,vscode,github,git)](https://skillicons.dev)
 
 ## Language & Frameworks
 
