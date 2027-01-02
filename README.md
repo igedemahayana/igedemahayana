@@ -23,7 +23,7 @@ Lead of<a href="https://www.instagram.com/codeglobaliti_developer/"> Code Global
 
 ## Tools Skilss
 
-[![My Skills](https://skillicons.dev/icons?i=figma&theme=light,notion,vercel,vscode,github,git)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=figma,notion,vercel,vscode,github,git)](https://skillicons.dev)
 
 ## Language & Frameworks
 
